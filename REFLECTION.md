@@ -23,4 +23,5 @@ leaving untill last.
 5. git commit -m "resolved HTML validation errors"
 6. git commit -m "added interests and creative section"
 7. git commit -m "added final review and polish"
-8. 
+8. git add REFLECTION.md
+9. git commit -m"Finalized reflection of assignment"
